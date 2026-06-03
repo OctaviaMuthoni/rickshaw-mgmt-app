@@ -1,0 +1,64 @@
+type User @table {
+  name: String!
+  email: String!
+  passwordHash: String!
+  role: String!
+  createdAt: Timestamp!
+  isActive: Boolean
+  lastLogin: Timestamp
+}
+
+type Rickshaw @table {
+  plateNumber: String!
+  chassisNumber: String!
+  status: String!
+  createdAt: Timestamp!
+  imageUrl: String
+}
+
+type RickshawInsurance @table {
+  rickshaw: Rickshaw!
+  policyNumber: String!
+  policyProvider: String!
+  startDate: Date!
+  expiryDate: Date!
+  policyDocumentUrl: String
+}
+
+type Operator @table {
+  name: String!
+  licenseNumber: String!
+  licenseExpiry: Date!
+  isActive: Boolean!
+  createdAt: Timestamp!
+  phoneNumber: String
+  avatarUrl: String
+}
+
+type OperatorLicenseUpdate @table {
+  operator: Operator!
+  newLicenseNumber: String!
+  newLicenseExpiry: Date!
+  updatedAt: Timestamp!
+  licenseDocumentUrl: String
+}
+
+type Assignment @table {
+  operator: Operator!
+  rickshaw: Rickshaw!
+  startDate: Date!
+  createdAt: Timestamp!
+  endDate: Date
+}
+
+type Remittance @table {
+  rickshaw: Rickshaw!
+  operator: Operator!
+  paymentDate: Date!
+  amountPaid: Float!
+  expectedAmount: Float!
+  mileageCovered: Float!
+  createdAt: Timestamp!
+  dayType: String
+  notes: String
+}

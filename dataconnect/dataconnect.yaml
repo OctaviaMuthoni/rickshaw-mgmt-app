@@ -1,0 +1,13 @@
+specVersion: "v1"
+serviceId: "rickshaw-management-app-service"
+location: "us-east4"
+schemas:
+  - source: "./schema"
+    datasource:
+      postgresql:
+        database: "rickshaw-management-app-database"
+        cloudSql:
+          instanceId: "rickshaw-management-app-instance"
+          # schemaValidation: "STRICT"     # STRICT mode makes Postgres schema match Data Connect exactly.
+          # schemaValidation: "COMPATIBLE" # COMPATIBLE mode makes Postgres schema compatible with Data Connect.
+connectorDirs: ["./example"]

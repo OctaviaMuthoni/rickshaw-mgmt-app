@@ -1,0 +1,56 @@
+{
+  "name": "TukTrack - Rickshaw Fleet Manager",
+  "short_name": "TukTrack",
+  "description": "Professional rickshaw fleet management system with M-Pesa integration",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0f1117",
+  "background_color": "#0f1117",
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230f1117' width='192' height='192'/><text x='96' y='96' font-size='80' text-anchor='middle' dominant-baseline='middle' fill='%23f5a623'>🛺</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%230f1117' width='512' height='512'/><text x='256' y='256' font-size='200' text-anchor='middle' dominant-baseline='middle' fill='%23f5a623'>🛺</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230f1117' width='192' height='192'/><text x='96' y='96' font-size='80' text-anchor='middle' dominant-baseline='middle' fill='%23f5a623'>🛺</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230f1117' width='192' height='192'/><text x='96' y='96' font-size='80' text-anchor='middle' dominant-baseline='middle' fill='%23f5a623'>🛺</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View fleet dashboard",
+      "url": "/?shortcut=dashboard",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><text x='48' y='48' font-size='60' text-anchor='middle' dominant-baseline='middle'>📊</text></svg>", "sizes": "96x96" }]
+    },
+    {
+      "name": "Record Remittance",
+      "short_name": "Remittance",
+      "description": "Record a new remittance",
+      "url": "/?shortcut=remittance",
+      "icons": [{ "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><text x='48' y='48' font-size='60' text-anchor='middle' dominant-baseline='middle'>💸</text></svg>", "sizes": "96x96" }]
+    }
+  ]
+}

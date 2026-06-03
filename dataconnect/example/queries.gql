@@ -1,0 +1,18 @@
+# dataconnect/example/queries.gql
+
+# 1. Query to list your fleet of rickshaws
+query listRickshaws @auth(level: PUBLIC) {
+  rickshaws {
+    id
+    status
+    # Add other fields here matching your schema.gql, e.g., model, registrationNumber
+  }
+}
+
+# 2. Mutation to log an M-Pesa or cash remittance
+mutation createRemittance($amount: Float!, $rickshawId: String!) @auth(level: PUBLIC) {
+  remittance_insert(data: {
+    amount: $amount
+    rickshawId: $rickshawId
+  })
+}
